@@ -1,0 +1,41 @@
+﻿GIT CONFIGURATION & REPOSITORY STATUS LOG
+Generated: 2026-12-28 23:56:38 +05:30
+Git Binary: C:\ProgramData\AKASH\GitHubDesktop\app-3.5.2\resources\app\git\cmd\git.exe
+========================================================================
+
+--- git --version ---
+git version 2.47.3.windows.1
+
+--- git config --list --global ---
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+user.name=AkashIT1106
+user.email=akashaaksss@gmail.com
+
+--- git remote -v ---
+origin	https://github.com/AkashIT1106/ADOBE-INDIA.git (fetch)
+origin	https://github.com/AkashIT1106/ADOBE-INDIA.git (push)
+
+--- git status (before commit) ---
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.gitignore
+	Day1/
+	Day2/
+	Day3/
+	Day4/
+	Evidence/
+	README.md
+	Week1_Learning_Report.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+--- Remote Check (pre-push ls-remote confirmed empty repo) ---
+Command: git ls-remote https://github.com/AkashIT1106/ADOBE-INDIA.git
+Result : exit code 0, no output (empty repository, safe to initialize main branch).

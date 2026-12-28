@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Temporary logs not part of curated Evidence/
+*.tmp
+*.log

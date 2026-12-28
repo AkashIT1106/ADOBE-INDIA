@@ -1,0 +1,48 @@
+﻿ENVIRONMENT INSPECTION LOG (VERBATIM TERMINAL OUTPUT)
+Generated: 2026-12-28 23:54:20 +05:30
+Note: Genuine terminal verification log (no GUI screenshots captured).
+========================================================================
+
+--- OS & PLATFORM ---
+Windows-11-10.0.26300-SP0
+
+--- PYTHON EXECUTABLE & VERSION ---
+Path    : C:\Users\AKASH\AppData\Local\Programs\Python\Python313\python.exe
+Python 3.13.0
+3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]
+
+--- WINDOWS STORE PYTHON STUB CHECK (where.exe python) ---
+C:\Users\AKASH\AppData\Local\Microsoft\WindowsApps\python.exe
+
+--- PIP VERSION ---
+pip 24.2 from C:\Users\AKASH\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13)
+
+
+--- JUPYTER VERSIONS ---
+Selected Jupyter core packages...
+IPython          : 9.19.1
+ipykernel        : 7.4.0
+ipywidgets       : not installed
+jupyter_client   : 8.10.0
+jupyter_core     : 5.9.1
+jupyter_server   : 2.21.3
+jupyterlab       : 4.7.0
+nbclient         : 0.11.0
+nbconvert        : 7.18.0
+nbformat         : 5.11.1
+notebook         : 7.7.0
+qtconsole        : not installed
+traitlets        : 5.16.1
+
+--- GIT INSTALLATION & VERSION ---
+Path    : C:\ProgramData\AKASH\GitHubDesktop\app-3.5.2\resources\app\git\cmd\git.exe
+git version 2.47.3.windows.1
+
+--- VS CODE VERSION ---
+Path    : C:\Users\AKASH\AppData\Local\Programs\Microsoft VS Code\bin\code.cmd
+1.150.0
+c1c08d4bc39acf595a956a93846b9cd257d466af
+x64
+
+--- OTHER DETECTED IDEs ---
+PyCharm 2025.1.1.1

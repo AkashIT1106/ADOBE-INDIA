@@ -1,0 +1,67 @@
+DAY 1 BASELINE ASSESSMENT — VERBATIM NOTEBOOK EXECUTION LOG
+Note: Reference code outputs verified. Personal student score remains PENDING.
+Notebook : Day1/Day1_Baseline_Assessment.ipynb
+Audited  : 2026-12-28 23:56:02
+Cells    : 11 total (7 markdown, 4 code)
+========================================================================
+
+--- Code Cell 1 [execution_count=1] ---
+=== PART A VERIFICATION ===
+Q2 valid identifiers: {'2nd_value': False, 'user-name': False, 'student_score_1': True, 'class (keyword check)': True}
+Q3 types: [(42, 'int'), (3.14, 'float'), ('Adobe', 'str'), (True, 'bool')]
+Q4 operators: 17 // 5 = 3 | 17 % 5 = 2 | 2 ** 3 = 8
+Q5 expression: 3 + 4 * 2 - (6 / 3) = 9.0 (type: float)
+Q6 type before int(): str | after int(): int | +10 = 35
+Q7 indentation block output: Pass
+
+--- Code Cell 2 [execution_count=2] ---
+=== PART B VERIFICATION ===
+Q8 sequence: [2, 6, 12, 20, 30, 42] -> Next term: 42
+Q9 divisible by 2 and 3: [6, 12, 18, 24, 30] -> Count: 5
+Q10 letters: ['A', 'C', 'F', 'J', 'O', 'U'] -> Next letter: U
+Q11 (x > 10) and not (y > 8): True
+Q12 grade for marks=74: C
+Q13 sum of evens in range(1, 6): 6
+Q14 iterations: 4 | trace of count: [2, 4, 8, 16]
+Q15 order: Understand (B) -> Design (D) -> Code (C) -> Test & Debug (A)
+
+--- Code Cell 3 [execution_count=3] ---
+=== PART C VERIFICATION ===
+Q16 Arithmetic (a=15, b=4):
+  a + b  = 19
+  a - b  = 11
+  a * b  = 60
+  a / b  = 3.75
+  a // b = 3
+  a % b  = 3
+
+Q17 Even or Odd:
+    0 -> Even
+    7 -> Odd
+   12 -> Even
+   -5 -> Odd
+
+Q18 Positive, Negative, or Zero:
+   14 -> Positive
+   -8 -> Negative
+    0 -> Zero
+
+Q19 Largest of Two Numbers:
+  (18, 12) -> 18 is larger than 12
+  (4, 9) -> 9 is larger than 4
+  (7, 7) -> Both numbers are equal (7)
+
+Q20 Basic Loop (1 to 5):
+  Numbers printed: [1, 2, 3, 4, 5]
+  Total sum (1..5): 15
+
+All 5 baseline reference exercises executed and passed assertions.
+
+--- Code Cell 4 [execution_count=4] ---
+=== DAY 1 BASELINE ASSESSMENT STATUS ===
+Reference Question Bank   : Complete (20/20 questions with answers)
+Reference Code Execution  : Verified (all Python cells executed cleanly)
+Personal Student Score    : PENDING STUDENT PARTICIPATION (not fabricated)
+Total Possible Marks      : 20
+
+Next Step: Attempt Q1–Q20 independently, fill in `score` values above, and re-run this cell.

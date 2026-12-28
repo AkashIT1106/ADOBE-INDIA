@@ -1,0 +1,79 @@
+DAY 4 FIVE CONDITIONAL & LOOP EXERCISES — VERBATIM EXECUTION LOG
+Notebook : Day4/Day4_Conditional_Loop_Exercises.ipynb
+Audited  : 2026-12-28 23:56:02
+Cells    : 18 total (12 markdown, 6 code)
+========================================================================
+
+--- Code Cell 1 [execution_count=1] ---
+=== Exercise 1 Output & Test Cases ===
+  Input:                 42  ->  Output: Positive  [PASS]
+  Input:                -17  ->  Output: Negative  [PASS]
+  Input:                  0  ->  Output: Zero      [PASS]
+  Input:               -0.0  ->  Output: Zero      [PASS]
+  Input:             0.0001  ->  Output: Positive  [PASS]
+  Input:            -0.0001  ->  Output: Negative  [PASS]
+  Input: 1000000000000000000  ->  Output: Positive  [PASS]
+  Input: -1000000000000000000  ->  Output: Negative  [PASS]
+
+--- Code Cell 2 [execution_count=2] ---
+=== Exercise 2 Output & Test Cases ===
+  Input:                         12  ->  Output: Even  [PASS]
+  Input:                          7  ->  Output: Odd   [PASS]
+  Input:                          0  ->  Output: Even  [PASS]
+  Input:                         -4  ->  Output: Even  [PASS]
+  Input:                         -9  ->  Output: Odd   [PASS]
+  Input: 10000000000000000000000001  ->  Output: Odd   [PASS]
+
+--- Edge Case Validation (Invalid Types) ---
+  Input:    3.5  ->  Raised TypeError as expected: Expected an integer, got float (3.5).  [PASS]
+  Input:   True  ->  Raised TypeError as expected: Expected an integer, got bool (True).  [PASS]
+  Input:    '8'  ->  Raised TypeError as expected: Expected an integer, got str ('8').  [PASS]
+
+--- Code Cell 3 [execution_count=3] ---
+=== Exercise 3 Output & Test Cases ===
+  Inputs: (10, 25, 15)  ->  Largest: 25  [PASS]
+  Inputs: (42, 18, 9)  ->  Largest: 42  [PASS]
+  Inputs: (5, 12, 99)  ->  Largest: 99  [PASS]
+  Inputs: (-5, -2, -9)  ->  Largest: -2  [PASS]
+  Inputs: (7, 7, 7)  ->  Largest: 7 (tie)  [PASS]
+  Inputs: (10, 10, 3)  ->  Largest: 10 (tie)  [PASS]
+  Inputs: (2.5, 2.51, 2.49)  ->  Largest: 2.51  [PASS]
+
+--- Code Cell 4 [execution_count=4] ---
+=== Exercise 4: Multiplication Table of 7 (1..10) ===
+  7 x  1 = 7
+  7 x  2 = 14
+  7 x  3 = 21
+  7 x  4 = 28
+  7 x  5 = 35
+  7 x  6 = 42
+  7 x  7 = 49
+  7 x  8 = 56
+  7 x  9 = 63
+  7 x 10 = 70
+
+=== Exercise 4 Test Cases & Edge Cases ===
+  Test 1 (n=7, limit=10)   : verified 10 rows (7 to 70)  [PASS]
+  Test 2 (n=-3, limit=5)   : ['-3 x  1 = -3', '-3 x  2 = -6', '-3 x  3 = -9', '-3 x  4 = -12', '-3 x  5 = -15']  [PASS]
+  Edge 1 (n=0, limit=4)    : ['0 x  1 = 0', '0 x  2 = 0', '0 x  3 = 0', '0 x  4 = 0']  [PASS]
+  Edge 2 (n=5, limit=0)    : [] (0 rows)  [PASS]
+  Edge 3 (limit=-2)        : Raised ValueError as expected: limit must be a non-negative integer, got -2.  [PASS]
+
+--- Code Cell 5 [execution_count=5] ---
+=== Exercise 5 Output & Test Cases ===
+  N =    5  ->  Loop Sum =     15  (Gauss Check:     15)  [PASS]
+  N =   10  ->  Loop Sum =     55  (Gauss Check:     55)  [PASS]
+  N =  100  ->  Loop Sum =   5050  (Gauss Check:   5050)  [PASS]
+  N =    0  ->  Loop Sum =      0  (Gauss Check:      0)  [PASS]
+  N =    1  ->  Loop Sum =      1  (Gauss Check:      1)  [PASS]
+  N = 1000  ->  Loop Sum = 500500  (Gauss Check: 500500)  [PASS]
+
+--- Edge Case Validation (Invalid N) ---
+  N =    -5  ->  Raised ValueError as expected: N must be a non-negative integer, got -5.  [PASS]
+  N =   3.5  ->  Raised ValueError as expected: N must be a non-negative integer, got 3.5.  [PASS]
+  N =  True  ->  Raised ValueError as expected: N must be a non-negative integer, got True.  [PASS]
+
+--- Code Cell 6 [execution_count=6] ---
+=== DAY 4 CONSOLIDATED VERIFICATION ===
+Exercises executed and verified: 5 / 5
+Result: ALL TESTS AND EDGE CASES PASSED!
